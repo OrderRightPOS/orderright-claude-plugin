@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "Connects Claude to OrderRight (POS/CRM for restaurants) and teaches it to answer questions about orders, revenue, reports, cashbook and menu, and to edit products safely.",
   "author": {
-    "name": "Codelegends"
+    "name": "Order Right POS UG"
   },
   "keywords": [
     "orderright",
